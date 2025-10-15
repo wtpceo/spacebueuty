@@ -96,7 +96,7 @@ export default function TestimonialsSection() {
           </div>
 
           {/* Review */}
-          <p className="text-gray-300 mb-6 italic">"{testimonials[activeIndex].review}"</p>
+          <p className="text-gray-300 mb-6 italic">&ldquo;{testimonials[activeIndex].review}&rdquo;</p>
 
           {/* Navigation */}
           <div className="flex justify-center space-x-2">

@@ -45,7 +45,7 @@ export default function HeroSection() {
             프리미엄 미용, 헬스, 뷰티의 미래
           </p>
           <p className="text-xl md:text-2xl mb-10 text-white drop-shadow-2xl font-normal max-w-4xl mx-auto leading-relaxed">
-            스페이스 뷰티는 <span className="text-cyan-400 font-semibold">'AI 스마트테크'</span>를 기반으로<br/>
+            스페이스 뷰티는 <span className="text-cyan-400 font-semibold">&apos;AI 스마트테크&apos;</span>를 기반으로<br/>
             고객에게 완벽한 진단과 솔루션을 제공하는 토탈케어 뷰티 서비스입니다.
           </p>
 
